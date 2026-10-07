@@ -1,0 +1,14 @@
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  line-height: normal;
+  color: var(--text-primary);
+}
+
+a {
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

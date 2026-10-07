@@ -1,0 +1,39 @@
+/* Mobile-first: from width and wider */
+@custom-media --mobile-up (width >= 360px);
+@custom-media --mobile-large-up (width >= 480px);
+@custom-media --tablet-up (width >= 768px);
+@custom-media --tablet-large-up (width >= 1024px);
+@custom-media --desktop-up (width >= 1200px);
+@custom-media --desktop-large-up (width >= 1440px);
+@custom-media --desktop-huge-up (width >= 1920px);
+
+/* Strictly below the next threshold */
+@custom-media --mobile-down (width < 480px);
+@custom-media --mobile-large-down (width < 768px);
+@custom-media --tablet-down (width < 1024px);
+@custom-media --tablet-large-down (width < 1200px);
+@custom-media --desktop-down (width < 1440px);
+@custom-media --desktop-large-down (width < 1920px);
+
+/* Exact range only */
+@custom-media --mobile-only (width < 360px);
+@custom-media --mobile-large-only (480px <= width < 768px);
+@custom-media --tablet-only (768px <= width < 1024px);
+@custom-media --tablet-large-only (1024px <= width < 1200px);
+@custom-media --desktop-only (1200px <= width < 1440px);
+@custom-media --desktop-large-only (1440px <= width < 1920px);
+
+/* Input mechanism */
+@custom-media --hover (hover: hover) and (pointer: fine);
+@custom-media --touch (hover: none) and (pointer: coarse);
+
+/* User preferences */
+@custom-media --motion-ok (prefers-reduced-motion: no-preference);
+@custom-media --motion-reduce (prefers-reduced-motion: reduce);
+@custom-media --dark (prefers-color-scheme: dark);
+@custom-media --light (prefers-color-scheme: light);
+
+/* Orientation and print */
+@custom-media --landscape (orientation: landscape);
+@custom-media --portrait (orientation: portrait);
+@custom-media --print print;

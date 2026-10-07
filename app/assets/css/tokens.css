@@ -1,0 +1,58 @@
+:root {
+  /* colors */
+  --color-neutral-base: 0 0 0;
+  --color-neutral-100: oklch(var(--color-neutral-base) / 100%);
+  --color-neutral-50: oklch(var(--color-neutral-base) / 50%);
+  --color-neutral-15: oklch(var(--color-neutral-base) / 15%);
+  --color-neutral-10: oklch(var(--color-neutral-base) / 10%);
+
+  /* semantic colors */
+  --text-primary: var(--color-neutral-100);
+  --text-secondary: var(--color-neutral-50);
+
+  /* typography */
+  --font-family-base: 'Ysabeau SC', sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-semi-bold: 600;
+
+  /* font-sizes */
+  --font-size-xs: 0.75rem; /* 12 */
+  --font-size-sm: 0.875rem; /* 14 */
+  --font-size-base: 1rem; /* 16 */
+  --font-size-lg: 1.125rem; /* 18 */
+  --font-size-xl: 1.25rem; /* 20 */
+  --font-size-2xl: 1.5rem; /* 24 */
+  --font-size-3xl: 1.75rem; /* 28 */
+  --font-size-4xl: 2rem; /* 32 */
+  --font-size-5xl: 2.75rem; /* 44 */
+  --font-size-display: 6rem; /* 96 */
+
+  /* space */
+  --space-unit: 0.25rem;
+  --space-0: 0;
+  --space-1: calc(1 * var(--space-unit)); /* 4   */
+  --space-2: calc(2 * var(--space-unit)); /* 8   */
+  --space-3: calc(3 * var(--space-unit)); /* 12  */
+  --space-4: calc(4 * var(--space-unit)); /* 16  */
+  --space-5: calc(5 * var(--space-unit)); /* 20  */
+  --space-6: calc(6 * var(--space-unit)); /* 24  */
+  --space-7: calc(7 * var(--space-unit)); /* 28  */
+  --space-8: calc(8 * var(--space-unit)); /* 32  */
+  --space-9: calc(9 * var(--space-unit)); /* 36  */
+  --space-10: calc(10 * var(--space-unit)); /* 40  */
+  --space-11: calc(11 * var(--space-unit)); /* 44  */
+  --space-12: calc(12 * var(--space-unit)); /* 48  */
+  --space-13: calc(13 * var(--space-unit)); /* 52  */
+  --space-14: calc(14 * var(--space-unit)); /* 56  */
+  --space-15: calc(15 * var(--space-unit)); /* 60  */
+  --space-16: calc(16 * var(--space-unit)); /* 64  */
+  --space-17: calc(17 * var(--space-unit)); /* 68  */
+  --space-18: calc(18 * var(--space-unit)); /* 72  */
+  --space-19: calc(19 * var(--space-unit)); /* 76  */
+  --space-20: calc(20 * var(--space-unit)); /* 80  */
+  --space-21: calc(21 * var(--space-unit)); /* 84  */
+  --space-22: calc(22 * var(--space-unit)); /* 88  */
+  --space-23: calc(23 * var(--space-unit)); /* 92  */
+  --space-24: calc(24 * var(--space-unit)); /* 96  */
+  --space-25: calc(25 * var(--space-unit)); /* 100 */
+}

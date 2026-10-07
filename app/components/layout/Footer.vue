@@ -28,7 +28,7 @@ const currentYear = new Date().getFullYear()
 
 <template>
   <footer class="layout-footer">
-    <div class="container">
+    <BaseContainer>
       <div class="navigation">
         <nav
           v-for="section in navigations"
@@ -63,7 +63,7 @@ const currentYear = new Date().getFullYear()
           © {{ currentYear }} ZARAHOME. Все права защищены.
         </p>
       </div>
-    </div>
+    </BaseContainer>
   </footer>
 </template>
 
@@ -71,17 +71,6 @@ const currentYear = new Date().getFullYear()
 .layout-footer {
   @media (--mobile-only) {
     padding-bottom: var(--space-16);
-  }
-
-  .container {
-    width: 100%;
-    padding-inline: var(--space-6);
-    margin-inline: auto;
-
-    @media (--tablet-up) {
-      max-width: 1300px;
-      padding-inline: var(--space-18);
-    }
   }
 
   .navigation {

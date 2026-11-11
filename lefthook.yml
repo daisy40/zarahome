@@ -1,0 +1,4 @@
+prepare-commit-msg:
+  commands:
+    devmoji:
+      run: npx --no-install devmoji -e --lint {1}

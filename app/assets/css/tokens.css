@@ -3,6 +3,7 @@
   --color-neutral-base: 0 0 0;
   --color-neutral-100: oklch(var(--color-neutral-base) / 100%);
   --color-neutral-50: oklch(var(--color-neutral-base) / 50%);
+  --color-neutral-30: oklch(var(--color-neutral-base) / 30%);
   --color-neutral-15: oklch(var(--color-neutral-base) / 15%);
   --color-neutral-10: oklch(var(--color-neutral-base) / 10%);
 
@@ -12,8 +13,10 @@
 
   /* typography */
   --font-family-base: 'Ysabeau SC', sans-serif;
+  --font-weight-light: 300;
   --font-weight-normal: 400;
   --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
 
   /* font-sizes */
   --font-size-xs: 0.75rem; /* 12 */

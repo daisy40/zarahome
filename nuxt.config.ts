@@ -7,10 +7,10 @@ export default defineNuxtConfig({
   postcss: {
     plugins: {
       '@csstools/postcss-global-data': {
-        files: ['./app/assets/css/breakpoints.css']
+        files: ['./app/assets/css/breakpoints.css'],
       },
-      'postcss-custom-media': {}
-    }
+      'postcss-custom-media': {},
+    },
   },
 
   icon: {
@@ -20,5 +20,11 @@ export default defineNuxtConfig({
         dir: './app/assets/icons',
       },
     ],
+  },
+
+  fonts: {
+    defaults: {
+      weights: [300, 400, 600, 700],
+    },
   },
 })

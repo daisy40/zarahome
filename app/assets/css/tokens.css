@@ -58,4 +58,13 @@
   --space-23: calc(23 * var(--space-unit)); /* 92  */
   --space-24: calc(24 * var(--space-unit)); /* 96  */
   --space-25: calc(25 * var(--space-unit)); /* 100 */
+
+  /* layout */
+  --container-max-width: 1300px;
+
+  /* shadows */
+  --shadow-base: 0 4px 25px 0 oklch(var(--color-neutral-base) / 7%);
+
+  /* motion */
+  --duration-base: 0.3s;
 }

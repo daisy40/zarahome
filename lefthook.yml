@@ -1,4 +1,11 @@
-prepare-commit-msg:
+pre-commit:
+  parallel: true
   commands:
-    devmoji:
-      run: npx --no-install devmoji -e --lint {1}
+    eslint:
+      glob: '*.{js,ts,vue,json,md,yml}'
+      run: pnpm eslint --fix {staged_files}
+      stage_fixed: true
+    stylelint:
+      glob: '*.{css,vue}'
+      run: pnpm stylelint --fix {staged_files}
+      stage_fixed: true

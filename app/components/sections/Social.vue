@@ -17,7 +17,7 @@ const cards = [
           Мы всегда готовы прийти на помощь
         </p>
       </div>
-      <ul class="cards">
+      <ul class="cards" role="list">
         <li v-for="card in cards" :key="card.title">
           <CardsSocial
             :title="card.title"

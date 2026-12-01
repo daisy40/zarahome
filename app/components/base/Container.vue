@@ -11,7 +11,7 @@
   margin-inline: auto;
 
   @media (--tablet-up) {
-    max-width: 1300px;
+    max-width: var(--container-max-width);
     padding-inline: var(--space-18);
   }
 }

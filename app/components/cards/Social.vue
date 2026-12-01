@@ -29,7 +29,7 @@ const { title, description, iconName } = defineProps<{
   padding-block: var(--space-12);
   padding-inline: var(--space-6);
   text-align: center;
-  transition: box-shadow 0.3s ease;
+  transition: box-shadow var(--duration-base) ease;
 
   .external-icon {
     position: absolute;
@@ -40,7 +40,7 @@ const { title, description, iconName } = defineProps<{
   }
 
   &:hover {
-    box-shadow: 0 4px 25px 0 rgb(0 0 0 / 7%);
+    box-shadow: var(--shadow-base);
 
     .external-icon {
       opacity: 1;

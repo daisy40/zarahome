@@ -1,11 +1,28 @@
+glob_matcher: doublestar
+
 pre-commit:
-  parallel: true
-  commands:
-    eslint:
-      glob: '*.{js,ts,vue,json,md,yml}'
-      run: pnpm eslint --fix {staged_files}
+  jobs:
+    - name: eslint
+      glob: '**/*.{js,ts,vue,json,md,yml,yaml}'
+      run: pnpm exec eslint --fix --no-warn-ignored {staged_files}
       stage_fixed: true
-    stylelint:
-      glob: '*.{css,vue}'
-      run: pnpm stylelint --fix {staged_files}
+    - name: stylelint
+      glob: '**/*.{css,vue}'
+      run: pnpm exec stylelint --fix --allow-empty-input {staged_files}
       stage_fixed: true
+
+commit-msg:
+  jobs:
+    - name: devmoji
+      run: |
+        f="{1}"
+        header=$(head -n 1 "$f")
+        case $header in
+          fixup!*|squash!*|amend!*|Merge*|Revert*) exit 0 ;;
+        esac
+        tmp=$(mktemp)
+        {
+          head -n 1 "$f" | pnpm exec devmoji --lint || { rm -f "$tmp"; exit 1; }
+          tail -n +2 "$f"
+        } > "$tmp"
+        mv "$tmp" "$f"

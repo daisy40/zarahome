@@ -8,7 +8,7 @@ const { title, description, iconName } = defineProps<{
 
 <template>
   <article class="social-card">
-    <Icon class="external-icon" name="custom:external-link" />
+    <Icon class="external" name="custom:external-link" />
     <Icon :name="iconName" size="40" />
     <h3 class="title">
       {{ title }}
@@ -31,7 +31,7 @@ const { title, description, iconName } = defineProps<{
   text-align: center;
   transition: box-shadow var(--duration-base) ease;
 
-  .external-icon {
+  .external {
     position: absolute;
     top: var(--space-2);
     right: var(--space-2);
@@ -42,7 +42,7 @@ const { title, description, iconName } = defineProps<{
   &:hover {
     box-shadow: var(--shadow-base);
 
-    .external-icon {
+    .external {
       opacity: 1;
     }
   }

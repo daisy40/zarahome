@@ -17,7 +17,7 @@ const cards = [
           Мы всегда готовы прийти на помощь
         </p>
       </div>
-      <ul class="cards" role="list">
+      <ul class="list" role="list">
         <li v-for="card in cards" :key="card.title">
           <SocialCard
             :title="card.title"
@@ -52,7 +52,7 @@ const cards = [
     color: var(--text-secondary);
   }
 
-  .cards {
+  .list {
     display: flex;
     flex-direction: column;
     gap: var(--space-11);

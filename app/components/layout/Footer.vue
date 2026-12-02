@@ -3,6 +3,7 @@ const navigations = [
   {
     id: 'shop',
     title: 'Магазин',
+    layout: 'grid',
     links: [
       { to: '#', label: 'Спальня' },
       { to: '#', label: 'Одежда и обувь' },
@@ -29,17 +30,17 @@ const currentYear = new Date().getFullYear()
 <template>
   <footer class="layout-footer">
     <BaseContainer>
-      <div class="navigation">
+      <div class="columns">
         <nav
           v-for="section in navigations"
           :key="section.id"
-          class="navigation-section"
+          class="column"
           :aria-labelledby="`footer-nav-${section.id}`"
         >
           <h2 :id="`footer-nav-${section.id}`" class="title">
             {{ section.title }}
           </h2>
-          <ul class="navigation-list" :class="`${section.id}-list`">
+          <ul class="links" :data-layout="section.layout">
             <li v-for="link in section.links" :key="link.label">
               <NuxtLink :to="link.to">
                 {{ link.label }}
@@ -47,7 +48,7 @@ const currentYear = new Date().getFullYear()
             </li>
           </ul>
         </nav>
-        <address class="navigation-section">
+        <address class="column">
           <h2 class="title">
             Контакты
           </h2>
@@ -55,7 +56,7 @@ const currentYear = new Date().getFullYear()
         </address>
       </div>
       <div class="legal">
-        <p class="description">
+        <p class="disclaimer">
           Содержание этого сайта защищено авторским правом и является собственностью ZARAHOME. ZARAHOME стремится к доступности.
         </p>
         <Icon name="custom:zarahome" size="21" />
@@ -73,7 +74,7 @@ const currentYear = new Date().getFullYear()
     padding-bottom: var(--space-16);
   }
 
-  .navigation {
+  .columns {
     display: none;
 
     @media (--tablet-up) {
@@ -93,23 +94,23 @@ const currentYear = new Date().getFullYear()
     font-weight: var(--font-weight-semi-bold);
   }
 
-  .navigation-section {
+  .column {
     display: flex;
     flex-direction: column;
   }
 
-  .navigation-list {
+  .links {
     display: flex;
     flex-direction: column;
     row-gap: var(--space-1);
     color: var(--text-secondary);
-  }
 
-  .shop-list {
-    display: grid;
-    grid-template-rows: repeat(5, min-content);
-    grid-auto-flow: column;
-    column-gap: var(--space-25);
+    &[data-layout='grid'] {
+      display: grid;
+      grid-template-rows: repeat(5, min-content);
+      grid-auto-flow: column;
+      column-gap: var(--space-25);
+    }
   }
 
   .email {
@@ -138,7 +139,7 @@ const currentYear = new Date().getFullYear()
     }
   }
 
-  .description {
+  .disclaimer {
     color: var(--text-secondary);
   }
 }

@@ -7,7 +7,7 @@ const { title, description, iconName } = defineProps<{
 </script>
 
 <template>
-  <article class="cards-social">
+  <article class="social-card">
     <Icon class="external-icon" name="custom:external-link" />
     <Icon :name="iconName" size="40" />
     <h3 class="title">
@@ -20,7 +20,7 @@ const { title, description, iconName } = defineProps<{
 </template>
 
 <style scoped>
-.cards-social {
+.social-card {
   position: relative;
   display: flex;
   flex-direction: column;

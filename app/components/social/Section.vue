@@ -8,7 +8,7 @@ const cards = [
 
 <template>
   <BaseContainer>
-    <section class="sections-social">
+    <section class="social-section">
       <div class="header">
         <h2 class="title">
           Не нашли ответ на свой вопрос?
@@ -19,7 +19,7 @@ const cards = [
       </div>
       <ul class="cards" role="list">
         <li v-for="card in cards" :key="card.title">
-          <CardsSocial
+          <SocialCard
             :title="card.title"
             :description="card.description"
             :icon-name="card.iconName"
@@ -31,7 +31,7 @@ const cards = [
 </template>
 
 <style scoped>
-.sections-social {
+.social-section {
   display: flex;
   flex-direction: column;
   gap: var(--space-11);

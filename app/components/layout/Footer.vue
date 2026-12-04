@@ -52,7 +52,7 @@ const currentYear = new Date().getFullYear()
           <h2 class="title">
             Контакты
           </h2>
-          <a href="mailto:info@zarahome.рф" class="email">info@zarahome.рф</a>
+          <a href="mailto:info@zarahome.xn--p1ai" class="email">info@zarahome.рф</a>
         </address>
       </div>
       <div class="legal">
